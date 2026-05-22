@@ -218,7 +218,7 @@ export const TemplatesTab: React.FC = () => {
       // Add a simulated new synced template to prove interactivity!
       const hasTemplate = templates.some(tpl => tpl.name === 'alerta_sucesso_ativacao');
       if (!hasTemplate) {
-        const newTemplate = {
+        const newTemplate: Template = {
           id: Date.now(),
           name: 'alerta_sucesso_ativacao',
           category: 'UTILITY',
